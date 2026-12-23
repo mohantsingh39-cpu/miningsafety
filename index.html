@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohant | Energy, industrial talent and mine safety</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--bg:#141414;--c:#1e1e1e;--g:#2b2b2b;--t:#fff;--m:#bdbdbd;--o:#FF4B0B}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{background:var(--bg);color:var(--m);font:17px/1.65 Barlow,Arial,sans-serif}
+h1,h2,h3{color:var(--t);font-family:'Barlow Condensed','Arial Narrow',sans-serif;line-height:1.08}
+h1{font-size:clamp(2.6rem,7vw,5.6rem);max-width:13ch}
+h2{font-size:clamp(2.1rem,4.5vw,3.4rem);margin-bottom:18px}
+h3{font-size:1.55rem;margin-bottom:8px}
+a{color:inherit}img{width:100%;height:100%;object-fit:cover;display:block}
+.w{width:min(1180px,92%);margin:auto}section{padding:96px 0}.alt{background:var(--c)}
+.ph{background:repeating-linear-gradient(135deg,#202020 0 14px,#262626 14px 28px);overflow:hidden}
+header{position:fixed;inset:0 0 auto;z-index:9;background:#141414f2;border-bottom:1px solid var(--g)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:74px;width:min(1320px,94%)}
+.logo{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--t);font:700 1.7rem 'Barlow Condensed',sans-serif}
+.logo i{width:34px;height:34px;background:var(--o);clip-path:polygon(0 0,100% 0,100% 70%,70% 100%,0 100%);display:grid;place-items:center;color:#141414}
+nav{display:flex;gap:20px;align-items:center;font-size:.93rem}nav a{text-decoration:none}nav a:hover{color:var(--o)}
+nav a.cu{padding:6px 12px;transition:.25s}nav a.cu:hover{background:#fff;color:#141414;transform:translateY(-2px)}
+#lessons{display:flex;flex-wrap:wrap}#lessons .card{flex:1 1 200px}
+.facts.six{grid-template-columns:repeat(3,1fr)}.facts h3{font-size:1.35rem}
+.soc{display:flex;gap:12px;margin-top:12px}footer .soc a,footer .soc button{display:grid;place-items:center;width:44px;height:44px;border:1px solid #555;border-radius:50%;background:none;color:#fff;font-size:1.2rem;padding:0;cursor:pointer;transition:.25s}
+footer .soc a:hover,footer .soc button:hover{background:var(--o);border-color:var(--o);color:#141414;transform:translateY(-3px)}
+@media(max-width:900px){.facts.six{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.facts.six{grid-template-columns:1fr}}
+.btn{display:inline-block;background:var(--o);color:#141414;border:2px solid var(--o);padding:12px 24px;font:600 1rem Barlow,sans-serif;cursor:pointer;text-decoration:none;transition:.25s}
+nav a.btn:hover,.btn:hover{background:#fff;border-color:#fff;color:#141414;transform:translateY(-2px)}
+.line{background:none;color:#fff;border-color:#777}
+.row{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+#menu{display:none;background:none;border:0;color:#fff}
+.hero{min-height:92vh;display:flex;align-items:flex-end;position:relative;padding:150px 0 0;isolation:isolate}
+.bgi{position:absolute;inset:0;z-index:-2}.hero:after,.cta:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#141414ee,#14141477);z-index:-1}
+.hero p{max-width:58ch;margin-top:20px;color:#ddd}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);margin-top:70px;border-top:3px solid var(--o)}
+.strip a{background:#141414e6;padding:20px;text-decoration:none;color:#fff;display:flex;gap:12px}.strip a:hover{background:var(--g)}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));margin-top:36px}
+.card{background:var(--c);border-bottom:3px solid var(--g);transition:.3s;display:flex;flex-direction:column}.alt .card{background:var(--bg)}
+.card:hover{transform:translateY(-6px);border-color:var(--o)}
+.card .ph{height:210px}.card>div:last-child{padding:24px;flex:1}.card button{margin-top:18px}
+svg.lucide{color:var(--o);flex:none}.btn svg.lucide,.logo svg.lucide{color:inherit}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.two>.ph{height:520px}
+ul{list-style:none}li{display:flex;gap:12px;margin-top:14px;color:#fff}
+.quote{background:var(--o);color:#141414;padding:38px;margin-top:40px;font:700 clamp(1.8rem,4vw,3rem)/1.1 'Barlow Condensed',sans-serif;text-align:center}
+.mosaic{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;margin-top:30px}
+.tile{position:relative;min-height:270px;display:flex;align-items:flex-end;padding:24px;isolation:isolate}
+.tile .bgi{transition:.5s}.tile:hover .bgi{transform:scale(1.03)}.tile:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent,#000d);z-index:-1}.tile{overflow:hidden}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:26px 0}
+.roles button{background:var(--bg);color:#fff;border:1px solid #444;padding:14px;text-align:left;cursor:pointer;font:inherit;display:flex;gap:10px}.roles button:hover{border-color:var(--o)}
+form{background:var(--bg);padding:30px;border-top:3px solid var(--o);display:grid;gap:13px}
+label{display:grid;gap:5px;font-size:.9rem}
+input,select,textarea{width:100%;background:var(--c);border:1px solid #555;color:#fff;padding:12px;font:inherit}
+:focus-visible{outline:2px solid var(--o);outline-offset:2px}
+.msg{min-height:1.5em;color:#fff}
+#chinakuri{background:#202020;border-block:6px solid var(--o)}
+.date{font:700 clamp(3rem,10vw,8rem)/1 'Barlow Condensed',sans-serif;color:var(--o);margin:26px 0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:#444;border:1px solid #444}
+.facts div{background:#202020;padding:18px;color:#fff}.facts b{display:block;color:var(--m);font-weight:400;font-size:.88rem}
+.time{border-left:3px solid var(--o);padding-left:26px;margin-top:20px}.time div{margin-bottom:24px}.time b{color:#fff;display:block}
+.note{border:1px solid var(--o);padding:20px;margin-top:26px;color:#ddd}
+.src a{display:block;margin-top:8px;color:#fff;overflow-wrap:anywhere}
+.cta{position:relative;isolation:isolate;text-align:center;padding:130px 0}.cta h2{max-width:20ch;margin:0 auto 16px}.cta .row{justify-content:center}
+footer{background:#0f0f0f;padding:70px 0 30px;font-size:.93rem}footer .grid a,.legal button{display:block;background:none;border:0;color:var(--m);font:inherit;text-decoration:none;cursor:pointer;padding:3px 0;text-align:left}footer a:hover{color:var(--o)}
+.legal{display:flex;gap:24px;flex-wrap:wrap;border-top:1px solid var(--g);margin-top:40px;padding-top:20px}
+dialog{margin:auto;width:min(620px,92%);background:var(--c);color:var(--m);border:0;border-top:4px solid var(--o);padding:30px}dialog::backdrop{background:#000c}
+.rv{opacity:0;transform:translateY(18px);transition:.6s}.rv.in{opacity:1;transform:none}
+@media(max-width:1100px){#menu{display:block}nav{display:none;position:absolute;top:74px;left:0;right:0;background:var(--bg);flex-direction:column;padding:24px;max-height:calc(100vh - 74px);overflow:auto}nav.open{display:flex}}
+@media(max-width:760px){.two,.mosaic,.strip,.roles{grid-template-columns:1fr}.two>.ph{height:300px}section{padding:66px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="logo" href="#home"><i><i data-lucide="zap"></i></i>Mohant</a>
+<button id="menu" aria-label="Open menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+<nav><a href="#home">Home</a><a href="#about">About Us</a><a href="#energy">Energy Solutions</a><a href="#recruitment">Recruitment</a><a href="#safety">Mining Safety</a><a href="#chinakuri">Chinakuri 2026</a><a href="#insights">Insights</a><a class="cu" href="#contact">Contact Us</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="bgi ph" data-img="35082153"></div>
+<div class="w"><h1>POWERING ENERGY. PROTECTING LIVES. BUILDING THE FUTURE.</h1>
+<p>Connecting skilled professionals, advancing energy solutions, and making mining operations safer through innovation, expertise, and responsible industrial practices.</p>
+<div class="row"><a class="btn" href="#services">Explore Our Services</a><a class="btn line" href="#apply">Join Our Network</a></div>
+<div class="strip"><a href="#energy"><i data-lucide="zap"></i>Energy and power solutions</a><a href="#recruitment"><i data-lucide="hard-hat"></i>Industrial and mining recruitment</a><a href="#safety"><i data-lucide="shield-check"></i>Mining safety and risk management</a></div></div></section>
+
+<section id="services"><div class="w"><h2>Our core services</h2><div class="grid" id="svc"></div></div></section>
+
+<section class="alt" id="about"><div class="w two"><div class="ph rv" data-img="1541888946425-d81bb19240f5"></div>
+<div class="rv"><p>WHO WE ARE</p><h2>Engineering a Safer, More Powerful Tomorrow.</h2>
+<p>We believe industrial progress should never come at the cost of human safety. Our mission is to connect industries with skilled talent, encourage responsible energy practices, and promote safer mining environments through knowledge, innovation, and collaboration.</p>
+<ul><li><i data-lucide="shield-check"></i>Safety-First Approach</li><li><i data-lucide="users"></i>Skilled Workforce Development</li><li><i data-lucide="leaf"></i>Sustainable Energy Vision</li></ul></div></div></section>
+
+<section id="safety"><div class="w"><h2>Making Every Mining Operation Safer.</h2><div class="grid" id="safe"></div><p class="quote">EVERY WORKER DESERVES TO RETURN HOME SAFELY.</p></div></section>
+
+<section id="chinakuri"><div class="w">
+<h2>CHINAKURI 2026: A WAKE-UP CALL FOR MINING SAFETY</h2>
+<p>Remembering the workers. Understanding the risks. Demanding safer mines.</p>
+<div class="date">13 DECEMBER 2026</div>
+<div class="facts six"><div><b>Incident</b>Chinakuri No. 3 Colliery explosion</div><div><b>Location</b>Kulti, near Asansol, West Bengal, India</div><div><b>Mine</b>Chinakuri No. 3 Underground Coal Mine</div><div><b>Owner</b>Eastern Coalfields Limited (ECL)</div><div><b>Operator</b>Innovative Mining Projects Private Limited, under a revenue-sharing arrangement</div><div><b>Investigation status</b>High-Level Committee constituted on 18 December. Its findings had not been added here as of 23 December 2026.</div></div>
+<h3 style="margin-top:36px">General safety recommendations</h3><p>Good practice for underground coal mines. These are not findings about Chinakuri.</p>
+<div class="facts six" style="margin-top:16px"><div><h3>Before a shift</h3>Test gas levels, confirm ventilation is running, inspect escape routes and account for everyone going underground.</div><div><h3>If readings rise</h3>Stop work, withdraw people and cut ignition sources. Restart only after a competent person confirms conditions are safe.</div><div><h3>Emergency readiness</h3>Keep self-rescuers, communication lines and rescue plans maintained, and rehearse them with all workers, including contractors.</div></div>
+<div class="two" style="margin-top:44px;align-items:start"><div>
+<h3>What happened</h3>
+<p>On the evening of 13 December 2026, an explosion occurred in the underground mine. It led to a major rescue and recovery operation involving specialised rescue teams, the National Disaster Response Force and other government agencies.</p>
+<div class="note"><b>Figures as reported on 22 December 2026</b><br>The government confirmed 36 bodies recovered. News reports gave a death toll of 42 or higher and differed on how many workers were still missing (about 19 to 20 in several accounts). These figures may have changed. Check official updates.</div>
+<div class="note"><b>Preliminary assessment:</b> methane build-up is suspected, and ventilation and underground conditions are under scrutiny.<br><b>Allegations:</b> workers and unions have reportedly said gas had been building up before the blast and that blasting continued despite ventilation problems.<br><b>Not yet established:</b> the cause and responsibility. Both are subject to official investigation.</div></div>
+<div><h3>Incident and investigation timeline</h3><div class="time">
+<div><b>13 December</b>Explosion at the colliery on Sunday evening.</div>
+<div><b>14 December</b>The government reports that about 40 workers are believed to be underground (a preliminary estimate) and that the Air Force, NDRF and coal company rescue teams have been mobilised.</div>
+<div><b>18 December</b>The Ministry of Coal constitutes a High-Level Committee, chaired by former Secretary Shailesh Kumar Singh, to report within 15 days.</div>
+<div><b>20 December</b>Army divers join the operation in flooded sections.</div>
+<div><b>22 December</b>Recovery continues, slowed by flooding.</div></div>
+<h3>What the committee is examining</h3><p>Causes and circumstances; compliance with safety regulations; gas monitoring and ventilation; emergency response and rescue preparedness; and possible negligence or systemic failures. <b style="color:#fff">Its findings will be added here when officially published.</b></p></div></div>
+<h2 style="margin-top:70px">What This Tragedy Teaches Us</h2><div class="grid" id="lessons"></div>
+<p class="quote">MINING PROGRESS MUST NEVER COME AT THE COST OF HUMAN LIVES.</p>
+<h3 style="margin-top:44px">LESSONS FOR THE FUTURE</h3>
+<p>Whatever the inquiry concludes, mines can reduce risk now. Continuous sensors can warn of rising gas and should be linked to clear rules for stopping work and withdrawing people. Independent inspections can test whether ventilation and escape routes work in practice. Trained supervisors and workers need the authority to refuse unsafe work without penalty. Contracts should state plainly who is responsible for safety, and management should act on every warning and record what it did.</p>
+<div class="src" style="margin-top:36px"><h3>Sources and official updates</h3>
+<a target="_blank" rel="noopener" href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351340&reg=48&lang=2">PIB, Ministry of Coal: High-Level Committee (18 December)</a>
+<a target="_blank" rel="noopener" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349197">PIB, Ministry of Coal: initial incident update (14 December)</a>
+<a target="_blank" rel="noopener" href="https://www.reuters.com/world/india/army-divers-join-india-coal-mine-rescue-scant-hope-survivors-week-2026-12-20/">Reuters: army divers join rescue</a>
+<a target="_blank" rel="noopener" href="https://www.downtoearth.org.in/mining/chinakuri-mine-explosion-what-happened-and-could-the-tragedy-have-been-prevented">Down To Earth: what happened</a>
+<a target="_blank" rel="noopener" href="https://www.outlookindia.com/national/asansol-mine-blast-19-still-missing-on-day-10-as-flooding-slows-search">Outlook: day 10 of the search (22 December)</a></div></div></section>
+
+<section id="energy"><div class="w"><h2>Energy and industrial innovation</h2><div class="mosaic" id="en"></div></div></section>
+
+<section class="alt" id="recruitment"><div class="w two" style="align-items:start"><div>
+<h2>Your Skills. Your Future. Our Industry.</h2><p>Discover opportunities in mining, engineering, renewable energy, industrial operations, and workplace safety.</p>
+<div class="roles" id="roles"></div><a class="btn" href="#apply">Explore Career Opportunities</a></div>
+<form id="apply" novalidate><h3>Recruitment enquiry</h3>
+<label>Full Name<input name="name" required autocomplete="name"></label>
+<label>Email Address<input name="email" type="email" required autocomplete="email"></label>
+<label>Phone Number<input name="phone" type="tel" required pattern="[+0-9 ()\-]{8,18}" autocomplete="tel"></label>
+<label>Area of Expertise<select name="area" required><option value="">Choose one</option></select></label>
+<label>Upload Resume (optional, PDF or Word, up to 5 MB)<input name="cv" type="file" accept=".pdf,.doc,.docx"></label>
+<button class="btn">Submit Application</button><p class="msg" role="status"></p></form></div></section>
+
+<section id="insights"><div class="w"><h2>Industry insights and latest updates</h2><div class="grid" id="news"></div></div></section>
+
+<section class="cta"><div class="bgi ph" data-img="1504307651254-35680f356dfd"></div><div class="w"><h2>LET'S BUILD A SAFER, STRONGER FUTURE TOGETHER.</h2><p>Join us in advancing industrial safety, connecting talent, and transforming the future of energy.</p><div class="row"><a class="btn" href="#enquiry">Contact Our Team</a><a class="btn line" href="#apply">Become a Part of Our Network</a></div></div></section>
+
+<section class="alt" id="contact"><div class="w two" style="align-items:start"><div><h2>Contact us</h2><p>Tell us about your energy project, hiring need or safety concern.</p><p style="margin-top:18px">Email / contact: mohantsingh.com<br>Office and Phone: +0000000000</p></div>
+<form id="enquiry" novalidate><label>Full Name<input name="name" required></label><label>Email Address<input name="email" type="email" required></label><label>Subject<input name="subject" required></label><label>Message<textarea name="message" rows="4" required minlength="10"></textarea></label><button class="btn">Send Enquiry</button><p class="msg" role="status"></p></form></div></section>
+</main>
+<footer><div class="w"><div class="grid">
+<div><a class="logo" href="#home">Mohant</a><p>Energy solutions, industrial talent and mine safety.</p><p style="color:#fff">Building Progress. Empowering People. Protecting Lives.</p></div>
+<div><h3>Quick Links</h3><a href="#about">About Us</a><a href="#chinakuri">Chinakuri 2026</a><a href="#contact">Contact Us</a></div>
+<div><h3>Our Services</h3><a href="#energy">Energy Solutions</a><a href="#recruitment">Recruitment</a><a href="#safety">Mining Safety</a></div>
+<div><h3>Career Opportunities</h3><a href="#recruitment">Open disciplines</a><a href="#apply">Submit your resume</a></div>
+<div><h3>Latest Insights</h3><a href="#insights">Safety, energy and skills</a></div>
+<div><h3>Contact Information</h3><span>mohantsingh.com</span><br><span>+0000000000</span><div class="soc"><button type="button" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></button><a href="https://www.youtube.com/@futeqon" target="_blank" rel="noopener" aria-label="WhatsApp (opens Futeqon on YouTube)"><i class="fa-brands fa-whatsapp"></i></a><a href="https://www.youtube.com/@futeqon" target="_blank" rel="noopener" aria-label="Futeqon on YouTube"><i class="fa-brands fa-youtube"></i></a></div></div></div></div>
+<div class="legal"><span>© 2026 Mohant</span><button data-d="privacy">Privacy Policy</button><button data-d="terms">Terms & Conditions</button></div></div></footer>
+<dialog id="dlg"><h3></h3><p></p><form method="dialog" style="background:none;border:0;padding:20px 0 0"><button class="btn">Close</button></form></dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const card=(title,text,icon,extra='',img='')=>`<article class="card rv">${img?`<div class="ph" data-img="${img}"></div>`:''}<div><i data-lucide="${icon}"></i><h3>${title}</h3><p>${text}</p>${extra}</div></article>`;
+const info={
+energy:['Energy Solutions','We help industrial sites understand their energy use, plan efficiency improvements and assess renewable and backup power options.'],
+recruit:['Industrial Recruitment','We match engineers, safety officers and technicians with roles in mining, energy and industry, with attention to qualifications and statutory certificates.'],
+safety:['Mining Safety','We support hazard identification, risk assessment, safety training and inspection readiness.'],
+n1:['Technology Meets Prevention','Gas sensors, personnel tracking and remote equipment can give earlier warnings and keep people away from hazards. They only help when alarms are maintained, calibrated and acted on. A clear rule for who stops work, and when, matters as much as the hardware.'],
+n2:["India's Energy Transition",'India has set a goal of 500 GW of non-fossil power capacity by 2030, while coal still supplies most of its electricity. The work ahead includes grids, storage, efficiency, and fair planning for coal-region workers and communities.'],
+n3:['Skilled Professionals in Mining','Ventilation officers, surveyors, mining and electrical engineers and trained technicians spot problems that checklists miss. Regular refresher training and the confidence to report concerns keep that skill useful.'],
+privacy:['Privacy Policy (draft)','This demonstration site does not send or store form entries. Before launch, state what data you collect, why, how long you keep it and how people can ask for deletion, and have it reviewed for compliance with applicable law.'],
+terms:['Terms & Conditions (draft)','Site content is general information, not engineering, safety or legal advice. Have final terms prepared by a qualified lawyer before launch.']};
+const more=k=>`<button class="btn line" data-d="${k}">${k[0]=='n'?'Read More':'Learn More'}</button>`;
+$('#svc').innerHTML=[['Powering Tomorrow','Delivering innovative energy solutions, supporting industrial efficiency, and promoting a sustainable energy future.','zap','energy','17232659'],['Connecting Talent with Opportunity','Connecting skilled professionals with opportunities across mining, energy, engineering, and industrial sectors.','users','recruit','32712453'],['Safety Beyond Standards','Promoting workplace safety through risk awareness, safety training, inspection practices, and modern safety technologies.','hard-hat','safety','5553499']].map(a=>card(a[0],a[1],a[2],more(a[3]),a[4])).join('');
+$('#safe').innerHTML=[['Workplace Safety','Promote safe working environments through awareness, proper procedures, and preventive practices.','shield-check'],['Risk Assessment','Identify workplace hazards and encourage proactive risk management.','triangle-alert'],['Worker Training','Improve safety awareness through regular training and professional development.','graduation-cap'],['Smart Safety Technology','Explore how monitoring systems, automation, and modern technologies can support safer mining operations.','radio']].map(a=>card(...a)).join('');
+$('#lessons').innerHTML=[['Gas Monitoring','Continuous monitoring and timely response to hazardous gas levels.','gauge'],['Ventilation Systems','Reliable ventilation infrastructure and regular inspections.','fan'],['Emergency Preparedness','Effective rescue planning, communication and emergency response systems.','siren'],['Worker Protection','Strict safety standards, appropriate training and protection for every worker, including contractual workers.','hard-hat'],['Accountability','Transparent investigations, independent inspections and enforcement of safety regulations.','scale']].map(a=>card(...a)).join('');
+$('#en').innerHTML=[['Renewable Energy','Solar and wind planned around industrial demand.','1466611653911-95081537e5b7'],['Industrial Energy Efficiency','Audits, efficient motors and better load management.','5953729'],['Clean Energy Transition','Practical, staged plans that protect reliability and jobs.','1509391366360-2e959784a276'],['Sustainable Mining Practices','Responsible water management, land restoration, resource conservation and reduced carbon emissions.','10591474']].map(a=>`<div class="tile ph rv"><div class="bgi ph" data-img="${a[2]}"></div><div><h3>${a[0]}</h3><p>${a[1]}</p></div></div>`).join('');
+$('#news').innerHTML=[['The Future of Mining Safety: Technology Meets Prevention','Mine safety. What monitoring can and cannot do.','radio','n1','1581091226825-a6a2a5aee158'],["India's Energy Transition: Opportunities and Challenges",'Energy. Balancing growth, reliability and cleaner power.','sun','n2','1497435334941-8c899ee9e8e9'],['Why Skilled Professionals Are Essential for the Mining Industry','Workforce. Why experience and training protect people.','users','n3','1504307651254-35680f356dfd']].map(a=>card(a[0],a[1],a[2],more(a[3]),a[4])).join('');
+['Mining Engineers','Electrical Engineers','Safety Officers','Mechanical Engineers','Energy Specialists','Industrial Technicians'].forEach(r=>{$('#roles').insertAdjacentHTML('beforeend',`<button data-role="${r}"><i data-lucide="hard-hat"></i>${r}</button>`);$('select').add(new Option(r))});
+
+$$('[data-img]').forEach(el=>{const i=new Image();i.alt='';i.loading=el.closest('.hero')?'eager':'lazy';i.onerror=()=>i.remove();const id=el.dataset.img,w=el.matches('.bgi')?1600:800;i.src=id.includes('-')?`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&q=70&w=${w}`:`https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=${w}`;el.append(i)});
+window.lucide&&lucide.createIcons();
+
+const nav=$('nav'),menu=$('#menu');
+const setMenu=o=>{nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)};
+menu.onclick=()=>setMenu(!nav.classList.contains('open'));
+nav.onclick=e=>{if(e.target.closest('a'))setMenu(false)};
+document.addEventListener('click',e=>{
+ const d=e.target.closest('[data-d]'),r=e.target.closest('[data-role]');
+ if(d){$('#dlg h3').textContent=info[d.dataset.d][0];$('#dlg p').textContent=info[d.dataset.d][1];$('#dlg').showModal()}
+ if(r){$('select').value=r.dataset.role;$('#apply').scrollIntoView();$('#apply input').focus({preventScroll:true})}
+});
+
+// Smooth in-page scrolling without changing the address (Home keeps its default).
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href');if(id==='#home')return;const t=$(id);if(!t)return;e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})});
+
+// Set to your form service URL (accepting multipart POST) to receive submissions.
+const ENDPOINT='';
+$$('#apply,#enquiry').forEach(f=>f.onsubmit=async e=>{
+ e.preventDefault();const m=$('.msg',f),file=f.cv&&f.cv.files[0];
+ const bad=[...f.elements].find(x=>x.willValidate&&!x.checkValidity());
+ if(bad){m.textContent=`Check "${bad.closest('label').firstChild.textContent.trim()}": ${bad.validationMessage}`;bad.focus();return}
+ if(file&&(file.size>5e6||!/\.(pdf|docx?)$/i.test(file.name))){m.textContent='Choose a PDF or Word file under 5 MB.';return}
+ if(!ENDPOINT){m.textContent='Your details passed the checks. This demo is not connected to a server, so nothing was sent.';return}
+ m.textContent='Sending…';
+ try{const res=await fetch(ENDPOINT,{method:'POST',body:new FormData(f)});if(!res.ok)throw 0;f.reset();m.textContent='Sent. Thank you, we will be in touch.'}
+ catch{m.textContent='Not sent. Check your connection and try again.'}
+});
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});$$('.rv').forEach(x=>io.observe(x))}else $$('.rv').forEach(x=>x.classList.add('in'));
+</script>
+</body>
+</html>
